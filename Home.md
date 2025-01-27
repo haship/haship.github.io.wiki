@@ -6,4 +6,3 @@
 * 2025/2/18
 
 
-[2024_yh2_02.pdf](https://github.com/user-attachments/files/18566018/2024_yh2_02.pdf)
